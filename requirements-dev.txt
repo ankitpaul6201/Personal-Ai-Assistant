@@ -1,5 +1,5 @@
 # Development & Testing Dependencies for JARVIS AI
-pytest>=7.4.0
+pytest>=9.1.1
 pytest-cov>=4.1.0
 pytest-asyncio>=0.21.0
 ruff>=0.1.0
